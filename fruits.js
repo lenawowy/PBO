@@ -19,8 +19,8 @@ class FruitBasket {
 }
 
 const fruits = new FruitBasket();
-fruits.addItem("Semangka");
-fruits.addItem("Nanas");
+fruits.addItem("Pir");
+fruits.addItem("Leci");
 fruits.getInformation();
-fruits.removeItem("Semangka");
+fruits.removeItem("Leci");
 fruits.getInformation();
